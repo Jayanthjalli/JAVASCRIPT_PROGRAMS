@@ -1,0 +1,248 @@
+<!DOCTYPE html>
+
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+
+<title>Password Validation</title>
+
+
+</head>
+
+<body>
+
+<form name="hg" action="demo1.html" method="post"
+      onsubmit="return verify()">
+
+First Name:
+<input type="text"
+       id="pwdname"
+       placeholder="Enter first name">
+
+<br><br>
+
+Last Name:
+<input type="text"
+       id="lastname"
+       placeholder="Enter last name">
+
+<br><br>
+
+Password:
+<input type="password"
+       id="pwdenter"
+       placeholder="Enter password">
+
+<br><br>
+
+Re-enter Password:
+<input type="password"
+       id="repwd"
+       placeholder="Re-enter password">
+
+<br><br>
+
+<h1 id="errmsg"></h1>
+
+<br><br>
+
+<button type="submit">
+    Submit
+</button>
+
+
+</form>
+
+
+
+
+<script>
+
+let pwna = document.getElementById("pwdname");
+let ltna = document.getElementById("lastname");
+
+function ch() {
+
+    let passname = pwna.value;
+    let lt = ltna.value;
+
+    console.log(passname);
+    console.log(lt);
+
+    if (passname == "" && lt == "") {
+
+        document.getElementById("errmsg").innerText =
+            "First Name and Last Name are required";
+
+        document.getElementById("errmsg").style.color = "red";
+
+    } else {
+
+        document.getElementById("errmsg").innerText = "";
+
+    }
+}
+
+pwna.addEventListener("input", ch);
+ltna.addEventListener("input", ch);
++
+
+</script>
+
+<!-- 
+<script>
+
+let firstname = document.getElementById("pwdname");
+let lastname = document.getElementById("lastname");
+
+let pwd = document.getElementById("pwdenter");
+let repwd = document.getElementById("repwd");
+
+let errmsg = document.getElementById("errmsg");
+
+let status = false;
+
+
+// Submit validation
+function verify() {
+
+    status = false;
+
+    checkName();
+    
+    if (status == false) {
+        return false;
+    }
+
+    checkPassword();
+
+    if (status == true) {
+        return true;
+    } else {
+        return false;
+    }
+}
+
+
+// First Name and Last Name validation
+function checkName() {
+
+    let fname = firstname.value;
+    let lname = lastname.value;
+
+    // Only alphabets allowed
+    let namePattern = /^[A-Za-z]+$/;
+
+
+    // First name empty
+    if (fname == "") {
+
+        errmsg.innerHTML = "Please enter first name.";
+        errmsg.style.color = "red";
+        status = false;
+
+    }
+
+    // First name contains numbers/special characters
+    else if (!namePattern.test(fname)) {
+
+        errmsg.innerHTML = "First name must contain only alphabets.";
+        errmsg.style.color = "red";
+        status = false;
+
+    }
+
+    // Last name empty
+    else if (lname == "") {
+
+        errmsg.innerHTML = "Please enter last name.";
+        errmsg.style.color = "red";
+        status = false;
+
+    }
+
+    // Last name contains numbers/special characters
+    else if (!namePattern.test(lname)) {
+
+        errmsg.innerHTML = "Last name must contain only alphabets.";
+        errmsg.style.color = "red";
+        status = false;
+
+    }
+
+    else {
+
+        status = true;
+    }
+}
+
+
+// Password validation
+function checkPassword() {
+
+    let store = pwd.value;
+    let store1 = repwd.value;
+
+    // Both fields are empty
+    if (store == "" && store1 == "") {
+
+        errmsg.innerHTML = "Password is required. Must fill it.";
+        errmsg.style.color = "red";
+
+        status = false;
+    }
+
+    // Password is empty
+    else if (store == "") {
+
+        errmsg.innerHTML = "Please enter password.";
+        errmsg.style.color = "red";
+
+        status = false;
+    }
+
+    // Re-enter password is empty
+    else if (store1 == "") {
+
+        errmsg.innerHTML = "Please re-enter password.";
+        errmsg.style.color = "red";
+
+        status = false;
+    }
+
+    // Passwords don't match
+    else if (store != store1) {
+
+        errmsg.innerHTML = "Password is mismatching.";
+        errmsg.style.color = "red";
+
+        status = false;
+    }
+
+    // Passwords match
+    else {
+
+        errmsg.innerHTML = "Password matched successfully.";
+        errmsg.style.color = "green";
+
+        status = true;
+    }
+}
+
+
+// Check names while typing
+firstname.addEventListener("input", checkName);
+lastname.addEventListener("input", checkName);
+
+// Check password while typing
+pwd.addEventListener("input", checkPassword);
+repwd.addEventListener("input", checkPassword);
+
+</script> -->
+
+</body>
+
+</html>

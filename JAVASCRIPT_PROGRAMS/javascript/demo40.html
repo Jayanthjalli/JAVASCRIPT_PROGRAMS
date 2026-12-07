@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+
+    <p id="ds">hello</p>
+        <p class="ew">bollo</p>
+    <p class="ew">chalo</p>
+    <h1>retro</h1>
+    <h1>retro</h1>
+    
+    
+ <ol>
+
+    <li class="item">
+john
+    </li>
+
+    <li class="item">rock</li>
+ </ol>
+
+ <ul>
+    <li class="oi">ok</li>
+    <li>um</li>
+        <li class="oi">bye</li>
+
+ </ul>
+    <script>
+// 1. getElementById()
+document.getElementById("ds").style.color = "orange";
+
+// 2. getElementsByClassName()
+let a = document.getElementsByClassName("ew");
+a[0].style.color = "red";
+a[1].style.color = "blue";
+
+// 3. getElementsByTagName()
+let f = document.getElementsByTagName("h1");
+f[0].style.fontSize = "10px";
+
+// 4. querySelector()
+let y = document.querySelector(".item");
+y.style.color = "yellow";
+
+// 5. querySelectorAll()
+let pq = document.querySelectorAll(".oi");
+
+pq.forEach(t => {
+    t.style.color = "blue";
+});
+    </script>
+</body>
+</html>

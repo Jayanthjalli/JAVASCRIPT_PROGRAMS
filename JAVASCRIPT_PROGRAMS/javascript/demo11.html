@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+<h1>enter the marks : </h1>
+enter the maths:
+<input type="number" id="mat">
+enter the Java:
+<input type="number" id="jav">
+enter the Sql:
+<input type="number" id="sq">
+
+<button  onclick="result()">Submit</button>
+<h1 id="show"> </h1>
+<h2 id="sd"></h2>
+
+    <script>
+            let maths=Number(prompt("enter the no :"));
+            let java=Number(prompt("enter the no :"));
+            let sql=Number(prompt("enter the no :"));
+let sum=maths+java+sql;
+let avg=sum/3;
+        function result(){
+console.log(avg);
+if(avg>=90 && avg<=100){
+document.getElementById("show").innerHTML="Excellent";
+document.getElementById("sd").innerHTML=avg;
+
+}
+else if(avg>=75 && avg<90){
+document.getElementById("show").innerHTML="very good";
+document.getElementById("sd").innerHTML=avg;
+
+}
+else if(avg>=60 && avg<75){
+document.getElementById("show").innerHTML="good";
+document.getElementById("sd").innerHTML=avg;
+
+}
+else if(avg>=50 && avg<60){
+document.getElementById("show").innerHTML="pass";
+document.getElementById("sd").innerHTML=avg;
+
+}
+else{
+document.getElementById("show").innerHTML="fail";
+
+
+}
+        }
+    </script>
+</body>
+</html>

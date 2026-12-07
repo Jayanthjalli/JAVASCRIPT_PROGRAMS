@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <!-- Javascript :-
+1.Write a JavaScript program to find the sum of numbers greater than 10.
+2.Write a JavaScript program to find the total salary of employees whose salary is greater than ₹25,000. -->
+
+    <script>
+        let arr=[10,20,30,40,50,60,70,80,90];
+        let sum=0;
+        for(let i=0;i<arr.length;i++){
+            if(arr[i]>10){
+                sum+=arr[i];
+            }
+        }
+        console.log("Sum of numbers greater than 10 is: "+sum);
+
+        let employees=[
+            {name:"John",salary:20000},
+            {name:"Jane",salary:38000},
+            {name:"Bob",salary:25000},
+            {name:"Alice",salary:40000}
+        ];
+        let totalSalary=0;
+        for(let i=0;i<employees.length;i++){
+            if(employees[i].salary>25000){
+                totalSalary+=employees[i].salary;
+            }
+        }
+        console.log("Total salary of employees whose salary is greater than ₹25,000 is: ₹"+totalSalary);
+    </script>
+
+</body>
+</html>

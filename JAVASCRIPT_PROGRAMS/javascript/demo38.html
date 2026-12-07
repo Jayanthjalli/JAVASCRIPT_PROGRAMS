@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+<!-- <u>2 page </u> -->
+    <ul id="unordered">
+<li>Arjun</li>
+<li>Rudra</li>
+<li>Venky</li>
+<li>Arjunkumar</li>
+<li>Rudravarsha</li>
+<li>Venkensh</li>
+<li>sarker</li>
+<li>ravi</li>
+<li>ramesh</li><li>kamesh</li>
+<li>eswar</li>
+<li>mohan</li>
+    </ul>
+    <script>
+
+
+let i=0;
+for(i=1;i<10;i++){
+console.log("this count : "+i);
+}
+
+let r=["jayanth" ,"kavya","bhavya"];
+for(let re of r ){
+console.log("this count : "+re);
+
+}
+let r1={name:"jayanth" ,son:"kavya",mother:"bhavya"}
+for(let re in r1 ){
+console.log("this count : "+r1[re]);
+console.log("this keys : "+re);
+
+
+}
+let str="Hello World";
+    let reversedStr="";
+    for(let char of str){
+        reversedStr=char+reversedStr;
+    }
+    console.log("Reversed string: "+reversedStr);
+let str1="Hello World";
+    let reversedStr1="";
+    for(let char of str1){
+        reversedStr1=reversedStr1+char;
+    }
+    console.log("Reversed string: "+reversedStr1);
+
+
+// for(let uy of r1 ){
+ // console.log("this one : "+uy); demo38.html:30 Uncaught TypeError: r1 is not iterable
+ //     at demo38.html:30:15
+
+// }
+
+    console.log("----------------------------SYMBOLS------------------------");
+let famous=Symbol("address");
+ famous1=Symbol("address");
+ famous2=Symbol("address");
+
+let so={name:"jayanth",roll:25,phone:9014550948,[famous]:"amalapuram",[famous1]:"kakainada",[famous2]:"hyderabad"};
+console.log(so);
+console.log("phone" in so);
+console.log(so.hasOwnProperty("roll"));
+
+
+
+
+    console.log("----------------------------2  new page EVENT DELEGATION ------------------------");
+document.getElementById("unordered").addEventListener("click",function(){
+  console.log( event.target.textContent);
+})
+
+
+    </script>
+</body>
+</html>

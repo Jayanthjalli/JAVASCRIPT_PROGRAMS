@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    
+<!-- 1.Write a JavaScript program to create a student object with the properties name, age, course, and college. Use a for...in loop to print all the property names and their values.
+2.Write a JavaScript program to print each name from an array using for...of.
+3.Write a JavaScript program to reverse a string using for...of. -->
+<script>
+
+    let student={
+        name:"John",
+        age:20,
+        course:"Computer Science",
+        college:"XYZ University"
+    };
+
+    for(let prop in student){
+        console.log(prop+": "+student[prop]);
+    }
+
+    let names=["Alice","Bob","Charlie","David"];
+    for(let name of names){
+        console.log(name);
+    }
+
+    let str="Hello World";
+    let reversedStr="";
+    for(let char of str){
+        reversedStr=char+reversedStr;
+    }
+    console.log("Reversed string: "+reversedStr);
+
+
+    let ds="jayanth";
+    let r="";
+    for(let f of ds){
+    r=f+r;
+
+    }
+    console.log(r);
+
+
+</script>
+</body>
+</html>

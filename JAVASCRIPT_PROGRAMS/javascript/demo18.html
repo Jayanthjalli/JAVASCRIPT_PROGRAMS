@@ -1,0 +1,40 @@
+<html>
+	<head>
+		 <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet">
+		<title> javascript</title>
+		<script src="./myscript.js"></script>
+		<style>
+			.outerMostDiv{
+				width: 400px;
+				height: 400px;
+				background-color: red;
+			}
+			.innerDiv{
+				width: 300px;
+				height: 300px;
+				background-color: green;
+			}
+			.innerMostDiv{
+				width: 200px;
+				height: 200px;
+				background-color: blue;
+			}
+		</style>
+	</head>
+	<body>
+		<p> hello </p>
+		<div class="outerMostDiv" id="div1">
+			<div class="innerDiv" id="div2">
+				<div class="innerMostDiv" id="div3">
+					<button type="button" id="btn1">CLICK</button>
+				</div>
+			</div>
+		</div>
+        <script>
+			document.getElementById("btn1").addEventListener("click", ()=>{console.log("hello"); event.stopPropagation();});
+			document.getElementById("div1").addEventListener("click", ()=>{console.log("bolo"); event.stopPropagation();});
+			document.getElementById("div2").addEventListener("click", ()=>{console.log("chalo"); event.stopPropagation();});
+			document.getElementById("div3").addEventListener("click", ()=>{console.log("khelo"); event.stopPropagation();});
+        </script>        
+	</body>
+</html>

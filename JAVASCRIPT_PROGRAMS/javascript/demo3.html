@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<!-- <body>
+    <input type="text" placeholder="enter your name" id="in">
+    <button type="button" id="btn"> click me  </button>
+        <p id="dem" class="dm">enter your name </p>
+
+    <script>
+document.getElementById("in").addEventListener("keypress",display);
+document.getElementById("btn").addEventListener("click",show);
+
+     document.getElementById("dem").style.color = "red";
+function show(){
+        let name=document.getElementById("in").value;
+
+    document.getElementById("dem").innerHTML=name;
+document.getElementById("dem").style.color = "green";
+}
+
+function display(event){
+let ch=event.which;
+    
+    if(!((ch>96 && ch<=122)|| (ch>65 && ch<=90)|| (ch==32)|| (ch==8)   ) ){
+event.preventDefault();
+
+}
+}
+
+
+
+
+    </script>
+</body> -->
+
+<body>
+
+<input type="text" id="iu">
+<button type="submit" id="bt"  >Submit</button>
+<h1 id="hi">Enter the name: </h1>
+    <script>
+document.getElementById("iu").addEventListener("keypress",display);
+document.getElementById("bt").addEventListener("click",show);
+function show(){
+let name=document.getElementById("iu").value;
+document.getElementById("hi").innerHTML=name;
+document.getElementById("hi").style.color="red";
+
+}
+
+function display(event){
+let ch=event.which;
+if(!(ch>=96 && ch<=122) || (ch>=65 && ch<=90) || (ch==32)||(ch==8)){
+    event.preventDefault();
+}
+
+
+
+}
+
+
+    </script>
+</body>
+</html>

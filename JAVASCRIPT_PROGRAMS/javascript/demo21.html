@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <script>    let emp={name:"jayanth",no:78,grreet:function(){
+        console.log("greet");
+    },};
+console.log(emp);
+console.log(emp.no);
+console.log(emp.grreet());
+
+console.log(emp.grreet);
+console.log(emp.grreet());
+// {name: 'jayanth', no: 78, grreet: ƒ}
+// demo21.html:13 78
+// demo21.html:10 greet
+// demo21.html:14 undefined
+// demo21.html:16 ƒ (){
+//         console.log("greet");
+//     }
+// demo21.html:10 greet
+// demo21.html:17 undefined
+
+//2
+function con(r,n){
+this.name=r;
+this.no=n;
+
+}
+
+let y=new con("jayan",90);
+console.log(y);
+console.log(y.name);
+console.log(y.no);
+
+//3
+class Animal{
+    constructor(name){
+this.name=name;
+console.log("constructor");
+
+    }
+    speak(){
+        console.log(`${this.name} makes a noice`);
+    }
+}
+    const dog=new Animal("jayanth");
+console.log(dog);
+console.log("break");
+console.log(dog.speak);
+dog.speak();
+
+//4
+
+const co={
+    drive(){console.log("driv");}
+};
+const my=Object.create(co);
+const my1=Object.create(co);
+const my2=Object.create(co);
+
+my.drive();
+my1.drive();
+my2.drive();
+
+console.log(my);
+
+//5
+
+const n=new Object();
+n.username="jay";
+n.no=12;
+console.log(n);
+console.log(n.username);
+console.log(n.no);
+
+
+//6
+
+function createUser(name)
+{
+    return{
+        name:name,
+        type:"demo",
+    };
+}
+
+const user=createUser("jayanth");
+console.log(user);
+console.log(user.name);
+console.log(user.type);
+
+
+
+// example arrays
+
+let empl={name:"jayanth",no:78,grreet:function(){
+        console.log("greet");
+    }, address:[{door:"3423",city:"hyd",pin:3432,},{curentCity:"amalapauram",loc:"rajy",phone:4637,}],};
+    console.log(empl.address);
+            console.log(empl.address[0].door);
+
+        console.log(empl.address[1].curentCity);
+
+ // closure
+function outer(){
+    let count=0;
+return {
+increment:function(){count++; return count},
+decrrement:function(){count--; return count},
+show:function(){ return count},
+};
+}
+
+const out=outer();
+console.log(out.increment());
+console.log(out.increment());
+console.log(out.increment());
+
+console.log(out.decrrement());
+console.log(out.show());
+
+
+    </script>
+</body>
+</html>

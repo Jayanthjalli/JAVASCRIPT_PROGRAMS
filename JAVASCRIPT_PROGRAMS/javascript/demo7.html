@@ -1,0 +1,140 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Product Images</title>
+
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css"
+          rel="stylesheet">
+</head>
+
+<body>
+
+<div class="container-fluid mt-5">
+
+    <div class="row">
+
+        <!-- LEFT SIDE : THUMBNAILS -->
+        <div class="col-md-1">
+
+            <div class="card">
+
+                <!-- IMAGE 1 -->
+                <div class="mb-3 card-body">
+
+                    <img src="../dog.jpg"
+                         alt="dog"
+                         class="img-fluid border rounded"
+                         onmouseenter="show(this)"
+                         onmouseout="display()">
+
+                </div>
+
+
+                <!-- IMAGE 2 -->
+                <div class="mb-3 card-body">
+
+                    <img src="../mr.attitude.jpg"
+                         alt="attitude"
+                         class="img-fluid border rounded"
+                         onmouseenter="show(this)"
+                         onmouseout="display()">
+
+                </div>
+
+
+                <!-- IMAGE 3 -->
+                <div class="mb-3 card-body">
+
+                    <img src="../compress .jpg"
+                         alt="image"
+                         class="img-fluid border rounded"
+                         onmouseenter="show(this)"
+                         onmouseout="display()">
+
+                </div>
+
+
+                <!-- IMAGE 4 -->
+                <div class="mb-3 card-body">
+
+                    <img src="../IMG-20240307-WA0003.jpg"
+                         alt="image"
+                         class="img-fluid border rounded"
+                         onmouseenter="show(this)"
+                         onmouseout="display()">
+
+                </div>
+
+            </div>
+
+        </div>
+
+
+        <!-- MAIN IMAGE -->
+        <div class="col-md-5">
+
+            <img src="../dog.jpg"
+                 alt="Main Product"
+                 class="img-fluid border rounded"
+                 id="imageStyle">
+
+        </div>
+
+
+        <!-- PRODUCT DETAILS -->
+        <div class="col-md-6">
+
+            <h2>Product Name</h2>
+
+            <p>
+                This is the product description.
+            </p>
+
+            <h3>₹999</h3>
+
+            <button class="btn btn-warning">
+                Add to Cart
+            </button>
+
+        </div>
+
+    </div>
+
+</div>
+
+
+<!-- <script>
+let oldimage=document.getElementById("imageStyle").src;
+let curentImg="";
+function show(imageScr){
+    curentImg=imageScr.src;
+    document.getElementById("imageStyle").src=imageScr.src;
+
+
+}
+function display(){
+document.getElementById("imageStyle").src=oldimage;
+oldimage=curentImg;
+}
+</script> -->
+
+<script>
+    let oldImage=document.getElementById("imageStyle").src;
+    let currentImage=" ";
+    function show(im){
+currentImage=im.src;
+document.getElementById("imageStyle").src=im.src;
+    }
+    function display(){
+document.getElementById("imageStyle").src=oldImage;
+oldImage=currentImage;
+    }
+</script>
+</body>
+
+</html>

@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Password Validation</title>
+</head>
+
+<body>
+
+    <input type="password" id="pwdenter" placeholder="Enter password">
+
+    <br><br>
+    
+    <input type="password" id="repwd" placeholder="Re-enter password">
+
+    <br><br>
+
+    <label id="errmsg"></label>
+<!-- 
+<script>
+let pass=document.getElementById("pwdenter");
+let repass=document.getElementById("repwd");
+        function checkPassword() {
+    let store=pass.value;
+        let store1=repass.value;
+        let err1=document.getElementById("errmsg");
+
+
+   if (store == "" && store1 == "") {
+
+                err1.innerHTML = "Password is required. Must fill it.";
+                err1.style.color = "red";
+
+            }
+}
+
+
+
+pass.addEventListener("input", checkPassword);
+        repass.addEventListener("input", checkPassword);
+</script> -->
+
+
+
+
+    <script>
+
+        let pwd = document.getElementById("pwdenter");
+        let repwd = document.getElementById("repwd");
+        let errmsg = document.getElementById("errmsg");
+
+
+        function checkPassword() {
+
+            let store = pwd.value;
+            let store1 = repwd.value;
+
+
+            // Both fields are empty
+            if (store == "" && store1 == "") {
+
+                errmsg.innerHTML = "Password is required. Must fill it.";
+                errmsg.style.color = "red";
+
+            }
+
+
+            // First password is empty
+            else if (store == "") {
+
+                errmsg.innerHTML = "Please enter password.";
+                errmsg.style.color = "red";
+
+            }
+
+
+            // Confirm password is empty
+            else if (store1 == "") {
+
+                errmsg.innerHTML = "Please re-enter password.";
+                errmsg.style.color = "red";
+
+            }
+
+
+            // Passwords are different
+            else if (store != store1) {
+
+                errmsg.innerHTML = "Password is mismatching.";
+                errmsg.style.color = "red";
+
+            }
+
+
+            // Passwords are same
+            else {
+
+                errmsg.innerHTML = "Password matched successfully.";
+                errmsg.style.color = "green";
+
+            }
+        }
+
+
+        // Check whenever user types
+        pwd.addEventListener("input", checkPassword);
+        repwd.addEventListener("input", checkPassword);
+
+    </script>
+
+</body>
+
+</html> 

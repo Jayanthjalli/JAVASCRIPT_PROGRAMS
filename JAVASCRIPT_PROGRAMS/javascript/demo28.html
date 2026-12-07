@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Stop Propagation Example</title>
+
+    <style>
+        #out, #ou, #o {
+            padding: 30px;
+            margin: 10px;
+            border: 2px solid black;
+            cursor: pointer;
+        }
+
+        #out { background-color: pink; }
+        #ou  { background-color: lightgray; }
+        #o   { background-color: lightgreen; }
+    </style>
+</head>
+<body>
+
+    <div id="out" onclick="fo(event)">
+        Parent: hai
+
+        <div id="ou" onclick="fo1(event)">
+            Child: hello
+
+            <div id="o" onclick="f(event)">
+                Inner: hi
+            </div>
+        </div>
+    </div>
+
+    <script>
+        function fo(event) {
+            event.stopPropagation();
+            console.log("Parent clicked");
+
+            document.getElementById("out").style.backgroundColor = "red";
+        }
+
+        function fo1(event) {
+            event.stopPropagation();
+            console.log("Child clicked");
+
+            document.getElementById("ou").style.backgroundColor = "black";
+            document.getElementById("ou").style.color = "white";
+        }
+
+        function f(event) {
+            event.stopPropagation();
+            console.log("Inner clicked");
+
+            document.getElementById("o").style.backgroundColor = "green";
+        }
+    </script>
+
+</body>
+</html>

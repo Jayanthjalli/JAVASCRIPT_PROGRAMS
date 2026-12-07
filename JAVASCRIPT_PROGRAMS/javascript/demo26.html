@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <script>
+let reg=/[a-z]/;
+const r="java is simple,secure,robust";//0
+
+// const r="JAVA is simple,secure,robust";//5
+let i=r.search(reg);
+console.log(i);
+let reg1=/[0-9]/;
+const r1="java is simple,secure,robust";//0
+
+let i1=r1.search(reg1);
+console.log(i1);//-1
+
+
+
+
+//indexof
+let reg11='is';
+const r11="java is simple,is  secure, is robust";
+
+let i11=r11.indexOf(reg11);
+console.log(i11);
+
+
+//how many occurence of is letter in a string
+let re11='is';
+const u1="java is simple,is  secure, is robust is and is good";
+let count=0;
+let p=u1.indexOf(re11);
+console.log(p);
+
+while(p!=-1){
+    count++;
+    p=u1.indexOf(re11,p+1);
+
+}
+console.log(re11+" timies count : "+count);
+
+
+
+//last index of
+let ij='is';
+const ok="java is simple,is  secure, is robust";
+
+let lk=ok.lastIndexOf(ij);
+console.log(lk);
+
+
+//includes
+
+let yg="inn";
+let ry="good odd in waste";
+if(ry.includes(yg)){
+console.log("found");
+}else{
+    console.log("not found");
+
+}
+
+//startWith
+let yg1="good";
+let ry1="good odd in waste";
+if(ry1.startsWith(yg1)){
+console.log("yes it begin");
+}else{
+    console.log("not begin");
+
+}
+
+
+//substring
+
+let no="6732798798";
+console.log(no.substring(7,11));
+//padding
+let y=no.substring(7,11);
+console.log(y.padStart(10,"*"));
+let yq=no.substring(1,4);
+
+console.log(yq.padEnd(10,"*"));
+
+    </script>
+
+</body>
+</html>

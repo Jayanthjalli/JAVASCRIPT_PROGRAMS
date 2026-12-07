@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Product Images</title>
+
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css"
+          rel="stylesheet">
+</head>
+
+<!-- <body>
+
+<div class="container-fluid mt-5">
+
+    <div class="row">
+
+        <div class="col-md-1">
+            <div class="card">
+
+            <div class="mb-3 card-body">
+                <img src="../dog.jpg"
+                     alt="dog"
+                     class="img-fluid border rounded" id="imageScr" onmouseenter="show(this)" onmouseout="display()">
+            </div>
+
+           
+            <div class=" card-body">
+                <img src="../mr.attitude.jpg"
+                     alt="dog"
+                     class="img-fluid border rounded"  id="imageScr" onmouseenter="show(this)" onmouseout="display()">
+            </div>
+
+            <div class=" card-body">
+                <img src="../compress .jpg"
+                     alt="dog"
+                     class="img-fluid border rounded"  onmouseenter="show(this)" onmouseout="display()">
+            </div>
+
+            <div class="mb-3 card-body">
+                <img src="../IMG-20240307-WA0003.jpg"
+                     alt="dog"
+                     class="img-fluid border rounded" onmouseenter="show(this)" onmouseout="display()">
+            </div>
+            </div>
+
+        </div>
+
+
+        <div class="col-md-5">
+
+            <img src="../dog.jpg"
+                 alt="Main Product"
+                 class="img-fluid border rounded" id="imageStyle" >
+
+        </div>
+
+
+        <div class="col-md-6">
+
+            <h2>Product Name</h2>
+
+            <p>
+                This is the product description.
+            </p>
+
+            <h3>₹999</h3>
+
+            <button class="btn btn-warning">
+                Add to Cart
+            </button>
+
+        </div>
+
+    </div>
+
+</div>
+
+
+<script>
+    function show(imageScr){
+document.getElementById("imageStyle").src=imageScr.src;
+    }
+    function display(){
+        document.getElementById("imageStyle").src="../dog.jpg";
+    }
+</script>
+</body> -->
+
+
+<body>
+
+    <div class="container-fluild">
+<div class="row">
+<div class="col-md-1">
+<div class="card">
+<div class="card-body">
+<div>
+<img src="../IMG-20240307-WA0003.jpg" alt="attitude" width="25%" height="30%" onmouseenter="show(this)"  onmouseleave="display()">
+
+</div>
+<div>
+<img src="../compress .jpg" alt="attitude" width="25%" height="30%" onmouseenter="show(this)"  onmouseleave="display()">
+
+</div>
+
+
+
+</div>
+</div>
+</div>
+<div class="col-md-11">
+<div class="card">
+<div class="card-body">
+<div>
+    <img src=".mr.attitude.jpg" alt="attitude" width="45%" height="50%" onmouseenter="show(this)"  onmouseleave="display()" id="imgStyle">
+
+</div>
+</div>
+</div>
+</div>
+
+</div>
+    </div>
+    
+
+    <script>
+function show(imh){
+document.getElementById("imgStyle").src=imh.src;
+}
+function display(){
+    document.getElementById("imgStyle").src="../dog.jpg";
+
+}
+
+    </script>
+</body>
+
+
+</html>

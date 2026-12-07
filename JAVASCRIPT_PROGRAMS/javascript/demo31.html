@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <script>
+        //spread operator
+        //copying and merging arrays
+    let number=[1,2,3,4,5];
+    let names=["gani","john","sai","rohit"];
+    let total=[...names,...number];
+
+    console.log(total);
+        //copying and merging objects
+        let emp={name:"alice",age:35};
+      let emp1={title:"developer",age:43};  //this age will be overlapped    age: 43
+let em={...emp,...emp1,country:"indis"};
+console.log(em);
+
+//passing array elements as the functional arguments
+    let numbe=[1,2,3,48,5];
+console.log(Math.max(...numbe));
+
+
+//rest parameter of the operator
+
+
+//function parameeters
+function  dis(...n){
+return n.reduce((ac,cure)=> ac+cure,0);
+}
+console.log(dis(10,20,30,40));
+
+function  dis1(role,...n){
+    console.log(role);
+
+let y= n.reduce((ac,cure)=> ac+cure,0);
+console.log(y);
+}
+dis1("admion",10,20,30,40);
+
+
+// destruucting arrays and objects
+
+
+    </script>
+</body>
+</html>

@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <!-- 1.Write a JavaScript program to find the largest number in an array using reduce().
+2.Write a JavaScript program to count the even numbers in an array using reduce.
+3.Write a JavaScript program to calculate the total salary of all employees using map() and reduce(). -->
+
+script>
+    const numbers = [1, 2, 3, 4, 5];
+    const largestNumber = numbers.reduce((max, current) => {
+        return current > max ? current : max;
+    }, numbers[0]);
+    console.log("Largest number:", largestNumber);  
+
+    const evenCount = numbers.reduce((count, current) => {
+        return current % 2 === 0 ? count + 1 : count;
+    }, 0);
+    console.log("Count of even numbers:", evenCount);
+
+    const employees = [
+        { name: "Alice", salary: 50000 },
+        { name: "Bob", salary: 60000 },
+        { name: "Charlie", salary: 70000 }
+    ];
+    const totalSalary = employees.map(emp => emp.salary).reduce((total, salary) => total + salary, 0);
+    console.log("Total salary of all employees:", totalSalary);
+</body>
+</html>

@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+
+
+    <!-- <script>
+        //callback using anonymous function  => (fatty arror)
+        load1(function(){
+        display();
+
+        });
+
+        function load1(callback){
+        let script=document.createElement('script');
+        script.src="hm.js";
+        document.head.append(script);
+                console.log("hai");
+                script.onload=() => callback();
+
+        }
+    </script> -->
+
+
+    <script>
+
+
+load1(function(){
+    display();
+});
+function load1(callback){
+
+
+let script=document.createElement("script");
+script.src="hm.js"
+document.head.append(script);
+console.log("hai");
+script.onload=()=>callback();
+}
+
+    </script>
+    
+</body>
+</html>

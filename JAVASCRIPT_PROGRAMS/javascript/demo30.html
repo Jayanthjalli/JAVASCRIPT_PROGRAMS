@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <script>
+//         1.Write a JavaScript program to find the most frequently occurring character in a string.
+let str="hai this is ram";
+let max=0;
+let char="";
+for(let i=0;i<str.length;i++){
+    char=str.charAt(i);
+    let count=0;
+    for(let j=0;j<str.length;j++){
+        if(char==str.charAt(j)){
+            count++;
+        }
+    }
+    if(count>max){
+        max=count;
+        char=str.charAt(i);
+    }
+    console.log(char+" "+count);
+    console.log("max char is "+char+" and max count is "+max);
+}
+    //  2.Write a JavaScript program to check whether one string is a substring of another string.
+    console.log("substring check");
+    const str1="hai this is ram";
+    const str2="this";
+    console.log("Is '"+str2+"' a substring of '"+str1+"'? "+str1.includes(str2));
+    const str3="hello";
+    console.log("Is '"+str3+"' a substring of '"+str1+"'? "+str1.includes(str3));
+
+
+
+
+
+
+
+
+    </script>
+</body>
+</html>

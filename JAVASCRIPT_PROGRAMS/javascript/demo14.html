@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <!-- 2.Create a function findLargest(arr) that accepts an array and returns the largest element. --> 
+
+    <script>
+let arr=[12,213,44,54,516];
+findLargest(arr);
+        function findLargest( arr  ){
+            let large=arr[0];
+for(let i=1;i<arr.length;i++){
+if(arr[i]>large){
+let temp=arr[i];
+arr[i]=large;
+large=temp;
+}
+}
+
+console.log(large);
+        }
+    </script>
+
+    
+</body>
+</html>

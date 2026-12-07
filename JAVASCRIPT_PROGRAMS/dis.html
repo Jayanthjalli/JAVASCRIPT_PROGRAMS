@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+<h1>welcome to our js classes</h1>
+Enter your Name :
+<input type="text" id="fw" onchange="cg()">
+<script>
+    function cg(){
+        var d=document.getElementById("fw");
+        d.value=d.value.toUpperCase();
+    }
+
+</script>
+
+
+<div  id="fs" onmouseover="mov(this)" onmouseout="mout(this)" style="color:rgb(54, 94, 94) ;background-color: chartreuse; width:350px;height:100px">
+mouse over me
+</div>
+
+<script>
+function mov(obj){
+    var e=document.getElementById("fs");
+    e.style.color="white";
+        e.style.backgroundColor="black";
+e.innerHTML="thank u";
+
+}
+function mout(obj){
+     var e1=document.getElementById("fs");
+             e1.style.backgroundColor="pink";
+
+}
+</script>
+<br><br><br><br>
+
+<div  id="fs1" onmousedown="mod(this)" onmouseup="moup(this)" style="color:rgb(54, 94, 94) ;background-color: chartreuse; width:350px;height:100px">
+    click me
+</div>
+
+<script>
+function moup(obj){
+    var r=document.getElementById("fs1");
+    r.style.color="aqua";
+    r.style.backgroundColor="brown";
+}
+function mod(obj){
+    var r=document.getElementById("fs1");
+    r.innerHTML="tq for supporting"
+    r.style.color="skyblue";
+    r.style.backgroundColor="grey";
+}
+</script>
+
+</body>
+</html>

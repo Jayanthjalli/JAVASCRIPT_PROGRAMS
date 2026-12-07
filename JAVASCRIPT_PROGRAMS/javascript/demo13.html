@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head><body>
+<!-- 
+    1.Create a function countVowels(str) that accepts a string and returns the number of vowels.
+2.Create a function findLargest(arr) that accepts an array and returns the largest element. -->
+
+<h1 onclick="result()">result</h1>
+<input type="text" id="d2">
+<script>
+    let a=prompt("enter the string");
+    console.log(a);
+        let count=0;
+
+   for(let i=0;i<a.length;i++){
+
+if(a[i]== 'a' || a[i]== 'e' || a[i]== 'i' || a[i]== 'o' ||a[i]== 'u'){
+count++;
+}
+   }
+   console.log(count);
+
+function result(){
+let d=document.getElementById("d2").value
+console.log(d);
+
+
+}
+
+</script>
+
+
+    
+</body>
+</html>

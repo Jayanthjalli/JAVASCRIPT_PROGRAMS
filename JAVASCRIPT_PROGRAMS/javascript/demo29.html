@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+
+    <script>
+
+ let o="   kjkjjk huhh uh  ";
+    console.log(o.length);
+    console.log(o.trim().length);
+    console.log(o.trimStart().length);
+    console.log(o.trimEnd().length);
+
+    
+//concat
+let str="js is simple teaches ";
+str=str.concat("by vishwa");
+console.log(str);
+
+let g="js  is simple and js is robust ";
+console.log(g.replace("js","javascript"));
+console.log(g.replace(/js/g,"javascript"));
+
+
+
+
+//13 class
+dis.call("hari",12,"hyd");
+function dis(num,address){
+console.log(this+":"+num+" - "+address);
+
+let si=["barkas","dsa"];
+cs.apply("jayanth",si);
+function cs(restrname,course){
+console.log(this+":"+restrname+" - "+course);
+
+}
+}
+
+
+const  result=disp.bind("jalli jayanth",121,"jfs");
+result();
+function disp(num,course){
+console.log(this+":"+num+" - "+course);
+
+}
+
+let user1={name:"abcd",marks:100};
+introduce.call(user1,"hello1","!");
+function introduce(greet,punct){
+    console.log(greet+" - "+punct+" - "+`${this.name}`+"-----  "+`${this.marks}`);
+}
+
+
+let user11={name:"xyz",marks:500};
+let read=introduce1.bind(user11,"hai","?");
+function introduce1(greet,punct){
+    console.log(greet+" - "+punct+" - "+`${this.name}`+"-----  "+`${this.marks}`);
+}
+
+let a=90;
+if(a==90){
+read();
+}else{
+    console.log("not exceuted the read() method");
+}
+
+// 14 class 
+
+
+			let numbers = [1, 2, 3, 4];
+			let newNumbers = numbers.map((num) => num*num);
+			console.log(numbers);
+			console.log(newNumbers);
+
+			let resut = numbers.reduce((acc, cv)=>acc+cv, 0);
+			console.log(resut);
+
+			let newArray = numbers.filter((currentValue)=>currentValue%2===0);
+			console.log(newArray);
+    </script>
+   
+</body>
+</html>

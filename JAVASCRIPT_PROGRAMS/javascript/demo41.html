@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <script>
+let m=new Map([["id",101],["name",103],["slary",6000]]);
+//Map(3) {'id' => 101, 'name' => 103, 'slary' => 6000}
+
+console.log(m);
+
+
+//2
+let c=new Map();
+c.set("id",101);
+c.set("name",103);
+c.set("slary",6000);
+console.log(c);
+let c1=new Map();
+c.set("id",104).set("name","jhg").set("slary",6000);
+console.log(c);
+console.log(c.get("name"));
+console.log(c.get("slary"));
+console.log(c.has("slary"));
+console.log(c.delete("slary"));
+
+console.log(c);
+// console.log(c.clear());
+console.log(c.size);
+console.log(c.keys());
+console.log(c.values());
+console.log(c.entries());
+ c.forEach(function(value,key,c){
+console.log("h",key,value);
+ });
+
+let m1=new Set();
+m1.add(10).add(20).add(30);
+ console.log(m1);
+
+
+    </script>
+    
+</body>
+</html>

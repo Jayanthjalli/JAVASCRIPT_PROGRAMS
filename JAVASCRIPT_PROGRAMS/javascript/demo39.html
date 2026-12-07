@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <script>
+        
+
+
+let students=[{name:"jayanth",marks:190,department:"science"},{name:"kumar",marks:810,department:"social"},{name:"ravi",marks:710,department:"history"}];
+let qualified=students.filter(s=>s.marks>60);
+qualified.forEach(s=>{
+    console.log(s.name+"  "+s.marks);
+});
+
+let ext=qualified.map(s=>s.marks);
+let saa=ext.reduce((a,b)=>a+b,0);
+console.log(saa);
+    </script>
+</body>
+</html>
